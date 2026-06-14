@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+faiss-cpu
+sentence_transformers
+pytesseract
+pdf2image
+python-dotenv
+pandas
+numpy
+requests
